@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17072f">
+<meta name="description" content="Christopher Kings Events — plan, organise and celebrate unforgettable events.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Christopher Kings Events</title>
+<style>
+:root{--ink:#17072f;--purple:#32105d;--violet:#6d28d9;--gold:#f5c451;--cream:#fffaf0;--muted:#6b6475;--line:#eee7f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:#21152f;background:#fff}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
+header{position:sticky;top:0;z-index:10;background:#17072ff2;backdrop-filter:blur(12px);color:white;border-bottom:1px solid #ffffff20}
+.nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;min-width:0}.brand-logo{display:block;width:230px;max-height:54px;object-fit:contain;object-position:left center}.mark{width:42px;height:42px;border:2px solid var(--gold);border-radius:14px;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:20px;font-weight:bold;box-shadow:0 0 18px #f5c45135}
+nav{display:flex;gap:22px;align-items:center;font-size:14px;color:#eee6f7}nav a:hover{color:var(--gold)}
+.cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:13px 20px;font-weight:800;background:var(--gold);color:#24133a;cursor:pointer;box-shadow:0 8px 22px #f5c45130}
+.btn.secondary{background:#fff;color:var(--purple);border:1px solid #e9def4;box-shadow:none}
+.menu{display:none;background:transparent;color:white;border:1px solid #ffffff55;border-radius:10px;padding:8px 11px}
+.hero{background:radial-gradient(circle at 80% 20%,#6d28d955,transparent 30%),linear-gradient(125deg,#17072f,#32105d 60%,#4a187d);color:white;overflow:hidden}
+.hero-inner{max-width:1120px;margin:auto;padding:82px 22px 78px;display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-.045em;margin:17px 0}.hero p{color:#e6dcef;font-size:18px;line-height:1.7;max-width:570px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero .secondary{background:transparent;color:white;border-color:#ffffff55}
+.hero-art{min-height:350px;border:1px solid #ffffff35;border-radius:30px;background:linear-gradient(145deg,#ffffff16,#ffffff05);display:grid;place-items:center;position:relative;box-shadow:0 30px 80px #09001470}
+.logo-art{padding:16px;background:#fff;overflow:hidden}.logo-art img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;border-radius:18px}.crown{font-size:84px;filter:drop-shadow(0 8px 18px #f5c45155)}.hero-logo{font-family:Georgia,serif;font-size:clamp(54px,7vw,82px);font-weight:bold;color:var(--gold);text-shadow:0 5px 0 #8a5100,0 12px 25px #0008}.hero-sub{font-weight:900;letter-spacing:.2em;font-size:14px}.spark{position:absolute;color:var(--gold);font-size:24px}.s1{top:28px;left:35px}.s2{bottom:32px;right:38px}
+.trust{max-width:1120px;margin:-1px auto 0;padding:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.trust div{background:var(--cream);border:1px solid #f2e6c9;border-radius:16px;padding:18px;text-align:center;font-weight:800;color:#39234f}.trust small{display:block;color:var(--muted);font-weight:500;margin-top:5px}
+
+.app-showcase{background:#fff}
+.showcase-frame{margin:0 auto;max-width:980px;padding:12px;border-radius:26px;background:linear-gradient(135deg,#32105d,#8b39c8 55%,#f5c451);box-shadow:0 22px 65px #24103922}
+.showcase-frame img{display:block;width:100%;height:auto;border-radius:17px}
+.showcase-frame figcaption{text-align:center;color:#fff;font-weight:800;padding:13px 8px 5px;letter-spacing:.04em}
+\nsection{padding:76px 22px}.wrap{max-width:1120px;margin:auto}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.035em;margin:10px 0}.section-head p{color:var(--muted);line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:22px;padding:25px;background:white;box-shadow:0 12px 34px #2c16400b}.card .ico{width:50px;height:50px;border-radius:16px;background:#f4eaff;color:var(--violet);display:grid;place-items:center;font-size:24px}.card h3{margin:17px 0 8px}.card p{color:var(--muted);line-height:1.65;font-size:14px}
+.gallery{background:#faf7fc}.gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:180px 180px;gap:14px}.tile{border-radius:20px;padding:22px;display:flex;align-items:end;color:white;font-weight:900;font-size:20px;overflow:hidden;background:linear-gradient(135deg,#301052,#8a43c8)}.tile:nth-child(1){grid-row:span 2;background:radial-gradient(circle at 40% 20%,#f5c45188,transparent 30%),linear-gradient(145deg,#32105d,#17072f)}.tile:nth-child(2){background:linear-gradient(135deg,#8b315c,#32105d)}.tile:nth-child(3){background:linear-gradient(135deg,#b26b19,#4a187d)}.tile:nth-child(4){background:linear-gradient(135deg,#203b74,#32105d)}.tile:nth-child(5){background:linear-gradient(135deg,#4b2674,#9c4c8e)}
+.booking{background:linear-gradient(135deg,#17072f,#32105d);color:white}.booking .section-head p{color:#d7c9e5}
+.booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}.booking-note{background:#ffffff12;border:1px solid #ffffff2b;border-radius:22px;padding:25px;color:#eee}.booking-note h3{color:var(--gold);font-size:24px}.booking-note p{line-height:1.7;color:#ddd}
+form{background:white;color:#241532;border-radius:24px;padding:27px;display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:800}input,select,textarea{border:1px solid #e4dce9;border-radius:12px;padding:13px;background:#fff;color:#241532;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--violet);box-shadow:0 0 0 3px #6d28d91a}textarea{min-height:100px;resize:vertical}.form-status{grid-column:1/-1;color:#32105d;font-size:14px;font-weight:700;line-height:1.5}
+footer{background:#10051f;color:#d8cce5;padding:34px 22px}.foot{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:var(--gold)}
+@media(max-width:760px){.brand-logo{width:185px;max-height:46px}nav{display:none;position:absolute;top:68px;left:0;right:0;background:#17072f;padding:20px;flex-direction:column;align-items:flex-start}.nav.open nav{display:flex}.menu{display:block}.nav>.cta{display:none}.hero-inner{grid-template-columns:1fr;padding-top:58px}.hero-art{min-height:180px}.logo-art{padding:10px}.trust{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:160px 160px 160px}.tile:nth-child(1){grid-row:auto;grid-column:span 2}.booking-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}form{grid-template-columns:1fr;padding:20px}.field.full{grid-column:auto}.gallery-grid{grid-template-columns:1fr 1fr;gap:9px}.tile{font-size:16px;padding:15px}}
+</style>
+</head>
+<body>
+<header><div class="nav" id="nav">
+<a class="brand" href="#home" aria-label="Christopher Kings Events home"><img class="brand-logo" src="assets/christopher-kings-events-logo.png" alt="Christopher Kings Events logo"></a>
+<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#app-showcase">App preview</a><a href="#gallery">Gallery</a><a href="#booking">Book an Event</a></nav>
+<a class="cta" href="#booking">Make a booking</a><button class="menu" id="menu" aria-label="Open menu">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div><div class="eyebrow">Plan • Organise • Celebrate</div><h1>Make every event <span style="color:#f5c451">unforgettable.</span></h1><p>Thoughtful planning, creative experiences and dependable event support for celebrations that deserve to be remembered.</p><div class="hero-actions"><a class="btn" href="#booking">Book your event →</a><a class="btn secondary" href="#services">Explore services</a></div></div>
+<div class="hero-art logo-art"><img src="assets/christopher-kings-events-logo.png" alt="Christopher Kings Events — Plan, Organise, Celebrate"></div>
+</div></section>
+<div class="trust"><div>✦ Personalised planning<small>Made around your occasion</small></div><div>♛ Memorable experiences<small>Details that make a difference</small></div><div>✓ Customer-first service<small>Clear booking requests</small></div></div>
+
+<section class="app-showcase" id="app-showcase">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">The Christopher Kings experience</div>
+      <h2>See the app experience</h2>
+      <p>Explore the visual direction for the Christopher Kings Events mobile experience.</p>
+    </div>
+    <figure class="showcase-frame">
+      <img src="assets/christopher-kings-events-app-showcase.png"
+           alt="Christopher Kings Events app showcase with services, home screen, gallery and booking screens">
+      <figcaption>Christopher Kings Events — Plan • Organise • Celebrate</figcaption>
+    </figure>
+  </div>
+</section>
+\n<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Events, made extraordinary</h2><p>Choose the support you need. We’ll help shape the details into a celebration that feels like yours.</p></div>
+<div class="cards">
+<div class="card"><div class="ico">♛</div><h3>Event planning</h3><p>Planning and coordination for occasions, gatherings and special celebrations.</p></div>
+<div class="card"><div class="ico">♡</div><h3>Weddings</h3><p>Thoughtful support for ceremonies, receptions and beautiful wedding moments.</p></div>
+<div class="card"><div class="ico">✦</div><h3>Parties & birthdays</h3><p>Bring birthdays, family celebrations and milestone moments to life.</p></div>
+<div class="card"><div class="ico">♫</div><h3>Shows & entertainment</h3><p>Support for live shows, performances and entertainment events.</p></div>
+<div class="card"><div class="ico">◎</div><h3>Photography</h3><p>Capture the atmosphere, people and moments that matter.</p></div>
+<div class="card"><div class="ico">▶</div><h3>Videography</h3><p>Event video coverage to help you relive and share the experience.</p></div>
+</div></div></section>
+<section class="gallery" id="gallery"><div class="wrap"><div class="section-head"><div class="eyebrow">A glimpse of the possibilities</div><h2>Set the scene for something special</h2><p>This sample gallery shows the kinds of occasions we can help you plan. Replace these tiles with your real event photographs before launch.</p></div>
+<div class="gallery-grid"><div class="tile">Elegant celebrations</div><div class="tile">Weddings</div><div class="tile">Live shows</div><div class="tile">Parties</div><div class="tile">Special moments</div></div></div></section>
+<section class="booking" id="booking"><div class="wrap"><div class="section-head"><div class="eyebrow">Let’s get started</div><h2>Tell us about your event</h2><p>Send a booking enquiry. This demo stores the request on this device and prepares a message you can copy.</p></div>
+<div class="booking-grid"><div class="booking-note"><h3>Your event starts here.</h3><p>Share a few details about your occasion. The team can then follow up to discuss availability, services and a suitable package.</p><p><strong style="color:#f5c451">Please note:</strong> Submitting this demo form does not send a booking to the company. Connect a business email or booking backend before publishing for customers.</p></div>
+<form id="bookingForm">
+<div class="field"><label for="name">Your name *</label><input id="name" required placeholder="Full name"></div>
+<div class="field"><label for="phone">Phone number *</label><input id="phone" required inputmode="tel" placeholder="+254..."></div>
+<div class="field"><label for="type">Event type *</label><select id="type" required><option value="">Choose event</option><option>Wedding</option><option>Birthday / Party</option><option>Corporate event</option><option>Live show</option><option>Photography</option><option>Videography</option><option>Other</option></select></div>
+<div class="field"><label for="date">Preferred date</label><input id="date" type="date"></div>
+<div class="field full"><label for="location">Event location</label><input id="location" placeholder="Town or venue"></div>
+<div class="field full"><label for="details">Tell us more</label><textarea id="details" placeholder="Guests, services needed, ideas or questions..."></textarea></div>
+<button class="btn field full" type="submit">Prepare booking request →</button><div class="form-status" id="status" aria-live="polite"></div>
+</form></div></div></section>
+</main>
+<footer><div class="foot"><div><strong>CHRISTOPHER KINGS EVENTS</strong><br><small>Plan • Organise • Celebrate</small></div><div>Professional event experiences. <br><small>Contact details can be added before public launch.</small></div><div>© <span id="year"></span> Christopher Kings Events</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+document.getElementById('bookingForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const data={name:document.getElementById('name').value.trim(),phone:document.getElementById('phone').value.trim(),type:document.getElementById('type').value,date:document.getElementById('date').value,location:document.getElementById('location').value.trim(),details:document.getElementById('details').value.trim(),createdAt:new Date().toISOString()};
+ const old=JSON.parse(localStorage.getItem('ck_event_enquiries')||'[]');old.push(data);localStorage.setItem('ck_event_enquiries',JSON.stringify(old));
+ const message=`CHRISTOPHER KINGS EVENTS — BOOKING ENQUIRY\\nName: ${data.name}\\nPhone: ${data.phone}\\nEvent: ${data.type}\\nDate: ${data.date||'Not specified'}\\nLocation: ${data.location||'Not specified'}\\nDetails: ${data.details||'None'}`;
+ const status=document.getElementById('status');status.textContent='Your request has been saved on this device. Copy the prepared message below and send it to the events team once their contact details are provided.';
+ const box=document.createElement('textarea');box.readOnly=true;box.value=message;box.style.width='100%';box.style.marginTop='10px';box.style.minHeight='130px';status.appendChild(box);box.focus();box.select();
+});
+if('serviceWorker' in navigator && location.protocol.startsWith('http')) window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script>
+</body></html>
